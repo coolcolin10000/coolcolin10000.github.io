@@ -44,7 +44,7 @@ $(function () {
 
     // TODO 3 - Create Collectables
 createCollectable("database", 1200, 700,);
-createCollectable("max", -1000, 450, 0, 0, -1000, 800);
+createCollectable("max", 1000, 450, 0, 0, 1000, 800);
 createCollectable("steve", 100, 200, 1, 1);
 
 
